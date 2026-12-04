@@ -1,12 +1,4 @@
-# Instalación
+# Configuracion PC-LINUX
 
 
-
-
-## Pasos
-
- - [Ingresar a LazyVim](https://www.lazyvim.org/)
- - Seguir lo pasos de instalacion
- - iniciar nvim en la terminal para que se instalen solo los plugins 
-
-
+Despues de instalado sistema operativo y programas arrastrar los archivos internos de carpetas raiz a sus carpetas correspondientes.
